@@ -1,0 +1,5 @@
+{
+  "name": "Water Sim (custom cubemap)",
+  "description": "WebGL water body",
+  "requestFramePermissions": []
+}
